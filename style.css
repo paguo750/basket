@@ -103,3 +103,6 @@ th{background:#d9ecea;color:#0a3d3a}
 .hb-nav a.nav-push,.hb-nav a.nav-main,.site-header .site-nav a.nav-push,.site-header .site-nav a.nav-main{background:var(--hb-accent);color:#fff}
 @media (min-width:728px){.hb-row1{height:56px}.hb-brand,.site-header .brand{min-height:56px}.hb-brand small,.site-header .brand small{display:inline}.hb-nav,.site-header .site-nav{mask-image:none;-webkit-mask-image:none}}
 @media (prefers-color-scheme:dark){.hb--basket,.site-header{--hb-bg:#172625;--hb-ink:#e6f2f1;--hb-ink-soft:#a3bcb9;--hb-line:#0f6f6a;--hb-accent:#4fb8b0;--hb-pill-bg:#223936;--hb-pill-ink:#e6f2f1;}}
+
+/* tech-audit-20261212: 横スクロール防止の全体ガード（個別クラス指定が優先） */
+img{max-width:100%;height:auto}
