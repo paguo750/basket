@@ -9,5 +9,6 @@
 - [日本代表ワールドカップ2027ガイド](https://basket.pug-o.jp/japan/): 出場決定の経緯・日程・抽選の流れ
 - [Bリーグとは](https://basket.pug-o.jp/bleague/): B.革新で2026-27からPREMIER・ONE・NEXTの3リーグ制へ。55クラブ構成・ライセンス審査・制度変更
 - [NBAとは](https://basket.pug-o.jp/nba/): 30チーム構成・82試合・NBAカップ・プレーイン・プレーオフの仕組みと日本人選手の追い方
+- [Bリーグ全55クラブ・NBA全30チーム一覧](https://basket.pug-o.jp/clubs/): PREMIER 26・ONE 25・NEXT 4を地区別にホームタウンつきで一覧化。NBA30チームもカンファレンス別
 - [バスケ用語解説](https://basket.pug-o.jp/glossary/): ピックアンドロール・24秒ルールなどの用語解説
 - [運営者情報](https://basket.pug-o.jp/about/): サイト概要
