@@ -11,5 +11,7 @@
 - [NBAとは](https://basket.pug-o.jp/nba/): 30チーム構成・82試合・NBAカップ・プレーイン・プレーオフの仕組みと日本人選手の追い方
 - [Bリーグ全55クラブ・NBA全30チーム一覧](https://basket.pug-o.jp/clubs/): PREMIER 26・ONE 25・NEXT 4を地区別にホームタウンつきで一覧化。NBA30チームもカンファレンス別
 - [NBA日本人選手特集](https://basket.pug-o.jp/japanese-nba/): NBA公式戦に出場した日本人選手は田臥勇太・渡邊雄太・八村塁・河村勇輝の4人。現役の挑戦とドラフト・ツーウェイ契約・Gリーグの道筋
+- [Bリーグドラフト特集](https://basket.pug-o.jp/bleague-draft/): 2027年1月28日開催・参加25クラブ・指名順1位は千葉ジェッツ。制度の仕組み、2026年の指名11名、NBAドラフトとの違い
+- [バスケ日本代表選手名鑑](https://basket.pug-o.jp/japan-players/): Window5帯同15選手と八村塁・河村勇輝の主要17選手をポジション・所属・役割で整理（2026年12月13日時点）
 - [バスケ用語解説](https://basket.pug-o.jp/glossary/): ピックアンドロール・24秒ルールなどの用語解説
 - [運営者情報](https://basket.pug-o.jp/about/): サイト概要
