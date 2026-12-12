@@ -7,6 +7,8 @@
   <url><loc>https://basket.pug-o.jp/about/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://basket.pug-o.jp/contact/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
   <url><loc>https://basket.pug-o.jp/privacy/</loc><lastmod>2026-12-12</lastmod><priority>0.5</priority></url>
+  <url><loc>https://basket.pug-o.jp/news/2026-12-12-iwate-big-bulls-kanazawa-78-72-20261212.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
+  <url><loc>https://basket.pug-o.jp/news/2026-12-12-yamagata-wyverns-niigata-69-98-11-renpai-20261212.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://basket.pug-o.jp/news/2026-12-12-akita-happinets-chiba-jets-taguchi-game-winner-20261212.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://basket.pug-o.jp/news/2026-12-12-toyama-grouses-yokohama-bcorsairs-three-straight-20261212.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
   <url><loc>https://basket.pug-o.jp/news/2026-12-12-tryhoop-okayama-bambitious-nara-90-62-20261212.html</loc><lastmod>2026-12-12</lastmod><priority>0.7</priority></url>
@@ -188,6 +190,7 @@
   <url><loc>https://basket.pug-o.jp/tags/Bリーグドラフト.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/Bリーグドラフト2027.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/Bリーグプレミア.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/Bリーグワン.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/CITIUS DRIVE.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/D.J・ニュービル.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/EASL.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
@@ -403,6 +406,7 @@
   <url><loc>https://basket.pug-o.jp/tags/ワールドカップ2027.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/三遠ネオフェニックス.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/中央大学.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/久岡賢太郎.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/京都ハンナリーズ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/介川アンソニー翔.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/仙台89ERS.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
@@ -435,7 +439,9 @@
   <url><loc>https://basket.pug-o.jp/tags/富樫勇樹.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/富永啓生.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/山崎一渉.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/山形ワイヴァンズ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/岐阜スゥープス.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/岩手ビッグブルズ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/岸本隆一.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/島根スサノオマジック.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/島田慎二.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
@@ -490,10 +496,12 @@
   <url><loc>https://basket.pug-o.jp/tags/賭博.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/越谷アルファーズ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/連勝.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/連敗.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/連敗ストップ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/重井史士.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/野村慧介.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/金沢サムライズ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
+  <url><loc>https://basket.pug-o.jp/tags/金沢武士団.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/長崎ヴェルカ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/青山学院大学.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
   <url><loc>https://basket.pug-o.jp/tags/青森ワッツ.html</loc><lastmod>2026-12-12</lastmod><priority>0.6</priority></url>
