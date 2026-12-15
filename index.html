@@ -59,25 +59,44 @@
   <!-- basket-news-top -->
 <section>
 <h2>最新のニュース</h2>
-<article class="card">
-<p class="sources">2026年12月16日（水） 8時</p>
-<h3><a href="news/2026-12-16-bleague-allstar-2027-guests-andteam-candy-tune-20261216.html">Bリーグオールスター2027に＆TEAMとCANDY TUNEが登場 nobodyknows+もライブ、1月15〜17日にIGアリーナ開催</a></h3>
-<p>Bリーグは15日、2027年1月15日から17日にIGアリーナで開くオールスターウィークエンドの出演アーティストとゲストを発表した。16日のU18オールスターではCANDY TUNEがハーフタイムに登場し、最終日17日に…</p>
-<p><a class="tag" href="tags/Bリーグ.html">Bリーグ</a> <a class="tag" href="tags/オールスター.html">オールスター</a> <a class="tag" href="tags/＆TEAM.html">＆TEAM</a> <a class="tag" href="tags/CANDY TUNE.html">CANDY TUNE</a> <a class="tag" href="tags/IGアリーナ.html">IGアリーナ</a></p>
-</article>
-<article class="card">
-<p class="sources">2026年12月16日（水） 2時</p>
-<h3><a href="news/2026-12-16-heat-bulls-125-120-giannis-triple-double-20261216.html">ヒート ヤニスがトリプルダブルでブルズに125-120 アデバヨ30得点、河村勇輝所属ブルズは追い上げ届かず</a></h3>
-<p>マイアミ・ヒートは現地14日、敵地でシカゴ・ブルズを125-120で下した。ヤニス・アデトクンボが28得点14リバウンド10アシストと移籍後3度目のトリプルダブルを記録し、バム・アデバヨも30得点7リバウンドで続いた。ブ…</p>
-<p><a class="tag" href="tags/マイアミ・ヒート.html">マイアミ・ヒート</a> <a class="tag" href="tags/シカゴ・ブルズ.html">シカゴ・ブルズ</a> <a class="tag" href="tags/ヤニス・アデトクンボ.html">ヤニス・アデトクンボ</a> <a class="tag" href="tags/バム・アデバヨ.html">バム・アデバヨ</a> <a class="tag" href="tags/河村勇輝.html">河村勇輝</a></p>
-</article>
-<article class="card">
-<p class="sources">2026年12月16日（水） 2時</p>
-<h3><a href="news/2026-12-16-nets-pistons-108-106-randle-buzzer-beater-20261216.html">ネッツ ランドルがブザービーターでピストンズに108-106 25得点11リバウンド、残り1.8秒の同点3Pを跳ね返す</a></h3>
-<p>ブルックリン・ネッツは現地14日、敵地でデトロイト・ピストンズに108-106で競り勝った。残り1.8秒にダニス・ジェンキンスの3ポイントで106-106と追いつかれたが、ジュリアス・ランドルがイゴール・デミンのインバウ…</p>
-<p><a class="tag" href="tags/ブルックリン・ネッツ.html">ブルックリン・ネッツ</a> <a class="tag" href="tags/デトロイト・ピストンズ.html">デトロイト・ピストンズ</a> <a class="tag" href="tags/ジュリアス・ランドル.html">ジュリアス・ランドル</a> <a class="tag" href="tags/ブザービーター.html">ブザービーター</a> <a class="tag" href="tags/ダニス・ジェンキンス.html">ダニス・ジェンキンス</a></p>
-</article>
-<p><a href="news/">ニュース一覧を見る</a></p>
+<style>
+.bk-latest-box{max-height:11em;overflow-y:auto;border:1px solid #c8dedb;border-radius:12px;background:#ffffff;color:#1d2b2a;padding:10px 14px}
+.bk-latest-row{font-size:14px;line-height:1.65;margin:4px 0}
+.bk-latest-row a{color:#1d2b2a;text-decoration:none;font-weight:600}
+.bk-latest-row a:hover{text-decoration:underline}
+.bk-latest-time{color:#5c6f6d;font-size:12px;margin-right:6px;white-space:nowrap}
+.bk-news-btns{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0 4px}
+.bk-today-btn{display:inline-block;background:#0a4f4b;color:#ffffff;font-weight:700;text-decoration:none;border-radius:999px;padding:9px 18px;min-height:24px}
+.bk-today-btn:hover{text-decoration:underline}
+.bk-rank-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.bk-rank-tab{font:inherit;cursor:pointer;border:1px solid #c8dedb;border-radius:999px;background:#ffffff;color:#1d2b2a;padding:6px 14px;font-size:13px;min-height:38px}
+.bk-rank-tab.is-on{background:#0a4f4b;color:#ffffff;border-color:#0a4f4b}
+.bk-rank-row{display:flex;gap:8px;align-items:baseline;font-size:14px;line-height:1.65;margin:6px 0}
+.bk-rank-row a{color:inherit;text-decoration:none;font-weight:600}
+.bk-rank-row a:hover{text-decoration:underline}
+.bk-rank-num{flex:0 0 auto;min-width:1.6em;text-align:center;background:#dff0ee;color:#0a3a37;border-radius:999px;font-size:.85em;padding:1px 6px}
+.bk-rank-meta{color:#5c6f6d;font-size:12px;white-space:nowrap}
+.bk-date-search{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:10px 0}
+.bk-date-search input[type="date"]{font:inherit;padding:8px 10px;border:1px solid #c8dedb;border-radius:8px;background:#ffffff;color:#1d2b2a;min-height:44px;box-sizing:border-box}
+.bk-date-search button{font:inherit;cursor:pointer;border:1px solid #0a4f4b;border-radius:999px;background:#0a4f4b;color:#ffffff;padding:8px 18px;min-height:44px}
+.bk-arch-card{display:block;background:#ffffff;color:#1d2b2a;border:1px solid #c8dedb;border-radius:12px;padding:12px 16px;margin:8px 0;text-decoration:none}
+.bk-arch-card:hover{text-decoration:underline}
+.bk-arch-head{display:block;font-weight:600;line-height:1.6}
+.bk-arch-meta{display:block;color:#5c6f6d;font-size:12px;margin-top:2px}
+.bk-tag-mini{display:inline-block;background:#dff0ee;color:#0a3a37;border-radius:999px;padding:0 8px;margin-right:4px;font-size:11px}
+@media (prefers-color-scheme:dark){
+.bk-latest-box{background:#172625;color:#e6f2f1;border-color:#2c4542}
+.bk-latest-row a{color:#e6f2f1}
+.bk-latest-time,.bk-rank-meta{color:#a3bcb9}
+.bk-rank-tab{background:#172625;color:#e6f2f1;border-color:#2c4542}
+.bk-rank-tab.is-on{background:#0a4f4b;color:#ffffff}
+.bk-rank-num{background:#223936;color:#e6f2f1}
+.bk-date-search input[type="date"]{background:#172625;color:#e6f2f1;border-color:#2c4542}
+.bk-arch-card{background:#172625;color:#e6f2f1;border-color:#2c4542}
+.bk-arch-meta{color:#a3bcb9}
+.bk-tag-mini{background:#223936;color:#e6f2f1}
+}
+</style><div class="bk-latest-box" aria-label="最新ニュース10件"><div class="bk-latest-row"><span class="bk-latest-time">12/16 8時</span><a href="/news/2026-12-16-bleague-allstar-2027-guests-andteam-candy-tune-20261216.html">Bリーグオールスター2027に＆TEAMとCANDY TUNEが登場 nobodyknows+もライブ、1月15〜17日にIGアリーナ開催</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/16 2時</span><a href="/news/2026-12-16-heat-bulls-125-120-giannis-triple-double-20261216.html">ヒート ヤニスがトリプルダブルでブルズに125-120 アデバヨ30得点、河村勇輝所属ブルズは追い上げ届かず</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/16 2時</span><a href="/news/2026-12-16-nets-pistons-108-106-randle-buzzer-beater-20261216.html">ネッツ ランドルがブザービーターでピストンズに108-106 25得点11リバウンド、残り1.8秒の同点3Pを跳ね返す</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/16 2時</span><a href="/news/2026-12-16-suns-hawks-124-106-booker-33-franchise-record-20261216.html">サンズ ブッカー33得点で球団歴代最多FG成功を更新 ホークスに124-106で連敗脱出</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/16 2時</span><a href="/news/2026-12-16-mavericks-bucks-119-104-flagg-35-20261216.html">マーベリックス フラッグ35得点11アシストでバックスに119-104 第3Q40得点の猛攻で逆転勝ち</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/16 2時</span><a href="/news/2026-12-16-hornets-raptors-110-99-miller-23-20261216.html">ホーネッツ ミラー23得点でラプターズに110-99 10月以来の連勝、次戦は八村塁のクリッパーズと対戦</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/15 23時</span><a href="/news/2026-12-15-kumamoto-volters-kagoshima-rebnise-118-91-20261215.html">熊本ヴォルターズが鹿児島に118-91で大勝 LJ・ピーク31得点、Bワン南地区首位を守る</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/15 23時</span><a href="/news/2026-12-15-tokyo-united-fukui-blowinds-73-69-20261215.html">東京ユナイテッドが福井に73-69で逆転勝ち 終盤1分でひっくり返し5連勝、Bワン東地区2位</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/15 20時</span><a href="/news/2026-12-15-chiba-jets-ira-brown-return-williams-nika-injury-20261215.html">千葉ジェッツ 44歳アイラ・ブラウンが3シーズンぶり復帰 ウィリアムスニカは全治6〜8週間でIL登録</a></div><div class="bk-latest-row"><span class="bk-latest-time">12/15 20時</span><a href="/news/2026-12-15-bleague-draft-2027-102-entries-closed-20261215.html">Bリーグドラフト2027志望届が締切 轟琉維ら102名エントリー、本田蕗以は現役高校生初の挑戦</a></div></div><p class="bk-news-btns"><a class="bk-today-btn" href="/news/2026-12/16/">今日のニュースを見る →</a><a class="bk-today-btn" href="/news/">全てのニュースを見る →</a></p>
 </section>
 <!-- /basket-news-top -->
   <div class="card-grid">
