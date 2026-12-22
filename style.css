@@ -197,3 +197,16 @@ details.list-more>summary{cursor:pointer;font-weight:700;color:var(--accent-deep
 .bk-pickup-card h3{font-size:.98rem;line-height:1.5}
 .bk-pickup-card p{font-size:.88rem;line-height:1.65}
 @media (max-width:640px){.bk-pickup .bk-pickup-card{flex:none}}
+
+/* scores/standings 20261222: 試合結果・順位表（ぱぐスタ型タブ） */
+.bk-tabs{display:flex;gap:8px;margin:10px 0}
+.bk-tab{flex:1;min-height:44px;border:2px solid var(--accent);border-radius:10px;background:var(--surface);color:var(--ink);font-weight:700;cursor:pointer;font-size:1rem}
+.bk-tab[aria-selected="true"]{background:var(--accent);color:#fff}
+.bk-game{display:flex;justify-content:space-between;gap:8px;padding:9px 10px;border:1px solid var(--border,#ccc);border-radius:10px;margin:6px 0;background:var(--surface);color:var(--ink);text-decoration:none}
+.bk-game .bk-score{font-weight:800;white-space:nowrap}
+.bk-game .bk-win{font-weight:800}
+.bk-table-wrap{overflow-x:auto}
+.bk-table{border-collapse:collapse;width:100%;font-size:.92rem}
+.bk-table th,.bk-table td{padding:6px 8px;border-bottom:1px solid var(--border,#ccc);text-align:right;white-space:nowrap}
+.bk-table th:nth-child(2),.bk-table td:nth-child(2){text-align:left;white-space:normal}
+@media (prefers-color-scheme:dark){.bk-tab[aria-selected="true"]{color:#06231f}}
