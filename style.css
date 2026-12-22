@@ -179,3 +179,21 @@ details.hub-more[open]>summary::after,
 details.news-day-fold[open]>summary::after,
 details.plans-area[open]>summary::after,
 details:not([class])[open]>summary::after{content:"閉じる";font-size:.9rem}
+
+/* pagusta-style 20261222: トップPICK UP・コーナー入口（骨格はぱぐスタ、色は青緑維持） */
+.bk-hero{padding:20px 0 4px}
+.bk-sec-h{margin-top:4px}
+.bk-pickup .bk-pickup-card{border:2px solid var(--accent);background:var(--surface);color:var(--ink)}
+.bk-pickup-card h3 a{color:var(--ink);text-decoration:none}
+.bk-pickup-card h3 a:hover{text-decoration:underline}
+.bk-corner-links{font-size:.92rem;line-height:2}
+details.list-more>summary{cursor:pointer;font-weight:700;color:var(--accent-deep);padding:8px 0;min-height:44px}
+@media (max-width:640px){
+  .bk-pickup .bk-pickup-card{flex:1 1 100%}
+  .hero h1{font-size:1.55rem}
+}
+.bk-pickup{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bk-pickup .bk-pickup-card{flex:none;padding:12px 14px}
+.bk-pickup-card h3{font-size:.98rem;line-height:1.5}
+.bk-pickup-card p{font-size:.88rem;line-height:1.65}
+@media (max-width:640px){.bk-pickup .bk-pickup-card{flex:none}}
