@@ -15,4 +15,4 @@
 - [バスケ日本代表選手名鑑](https://basket.pug-o.jp/japan-players/): Window5帯同15選手と八村塁・河村勇輝の主要17選手をポジション・所属・役割で整理（2026年12月13日時点）
 - [バスケを調べる](https://basket.pug-o.jp/guide/): 日本代表・Bリーグ・NBA・用語解説のガイドを目的別に束ねた入口ページ
 - [バスケ用語解説](https://basket.pug-o.jp/glossary/): ルール・戦術・指標・リーグ用語の全48用語。24秒ルール、ピックアンドロール、フリーエージェント、バード権、ラグジュアリータックス、ドラフトロッテリーなど
-- [運営者情報](https://basket.pug-o.jp/about/): サイト概要
+- [サイト情報](https://basket.pug-o.jp/about/): サイト概要
